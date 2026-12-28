@@ -54,6 +54,9 @@ func _ready() -> void:
 	if !_editor_defaults_set:
 		_set_editor_defaults.call_deferred()
 	else:
+		# A saved scene can share LabelSettings between instances without calling _set().
+		if label_settings != null:
+			label_settings = label_settings.duplicate()
 		_check_line_count.call_deferred()
 	AutoSizeLabelManager.register_label(self)
 	_connect_signals.call_deferred()
