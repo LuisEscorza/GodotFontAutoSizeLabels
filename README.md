@@ -16,9 +16,13 @@
   
 </p>
 
+> [!CAUTION]
+> **Note:** The functionality of this addon was finally added to the Godot Engine itself, so this project won't be worked on anymore. It's advised to use the built-in feature, which will receive bug fixes and improvements. This repo will remain public, but don't expect any new releases or fixes.
+
 <p align="center">
   <img src="https://github.com/LuisEscorza/GodotLabelFontAutoSizer/blob/main/media/preview.gif?raw=true"/>
 </p>
+
 
 #### *Disclaimer: Text with different font sizes when not intended usually look bad, so I'd advise using this addon pretty much as a last resort. Before using this addon you should probably try adding more space for your text, using abbreviated words, or adding a scrol bar.*
 
